@@ -23,7 +23,7 @@ repository               : "caegomezca.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "profile.jpg"
   name             : "Camilo E. Gomez C."
   pronouns         : # example: "she/her"  
   bio              : "Experimentalist, PhD candidate at CERGE-EI"
