@@ -26,7 +26,7 @@ author:
   avatar           : "profile.png"
   name             : "Camilo E. Gomez C."
   pronouns         : # example: "she/her"  
-  bio              : "Experimental economists, 6th-year PhD Student at CERGE-EI"
+  bio              : "Experimentalist, PhD candidate at CERGE-EI"
   location         : "Prague, CZ"
   employer         : "CERGE-EI"
   uri              : # URL
@@ -57,7 +57,7 @@ author:
 
   # Social media
   artstation       : # Username
-  bluesky          : "bsky.app" # Replace this with you Bluesky username
+  bluesky          : # Username
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
@@ -84,6 +84,8 @@ author:
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
+  working:
+    title: 'Work in Progress'
   books:
     title: 'Books'
   manuscripts:
